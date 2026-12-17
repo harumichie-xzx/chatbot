@@ -4,7 +4,6 @@ const path = require("path");
 const { generateReply } = require("./ai/engine");
 
 const app = express();
-const PORT = 3000;
 
 // Membaca data JSON
 app.use(express.json());
