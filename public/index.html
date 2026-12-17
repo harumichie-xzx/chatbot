@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Asisten AI</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="app">
+
+    <!-- Header -->
+    <header class="header">
+      <h1>Asisten AI</h1>
+    </header>
+
+    <!-- Area percakapan -->
+    <main id="chat-log" class="chat-log">
+
+      <div class="message bot">
+        Halo! Ada yang bisa saya bantu?
+      </div>
+
+    </main>
+
+    <!-- Input pesan -->
+    <form id="chat-form" class="chat-form">
+
+      <input
+        type="text"
+        id="user-input"
+        placeholder="Ketik pesan..."
+        autocomplete="off"
+        required
+      >
+
+      <button type="submit" id="send-button">
+        Kirim
+      </button>
+
+    </form>
+
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
