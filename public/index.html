@@ -1,73 +1,111 @@
-
 <!DOCTYPE html>
 <html lang="id">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101014">
-
   <title>Mira AI</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
   <div class="app">
-
     <header class="header">
-      <div class="brand">
-        <div class="brand-icon">M</div>
-        <div class="brand-info">
-          <h1>Mira AI</h1>
-          <span class="status">● Online</span>
-        </div>
-      </div>
+  <div class="brand">
+    <svg viewBox="0 0 64 64" class="mr-logo">
+  <!-- Huruf M -->
+  <path
+    d="M8 48 V16 L24 32 L32 24 V48"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="5"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
 
-      <button type="button" class="menu-button" aria-label="Menu">
-        ⋮
-      </button>
+  <!-- Huruf R -->
+  <path
+    d="M32 16 H43
+       C56 16 56 32 43 32
+       H32 L54 48"
+    fill="none"
+    stroke="#9875FF"
+    stroke-width="5"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+</svg>
+    <div class="brand-info">
+      <h1>Mira</h1>
+      <span class="status">
+        <span class="status-dot"></span> Online
+      </span>
+    </div>
+  </div>
+
+  <div class="menu-container">
+    <button
+      type="button"
+      class="menu-button"
+      id="menu-button"
+      aria-label="Buka menu"
+    >
+      ☰
+    </button>
+
+    <div class="menu-dropdown" id="menu-dropdown">
+      <button type="button" data-menu="history">Riwayat Chat</button>
+      <button type="button" data-menu="new-chat">Chat Baru</button>
+      <button type="button" data-menu="settings">Pengaturan</button>
+      <button type="button" data-menu="about">Tentang Mira</button>
+    </div>
+  </div>
     </header>
 
-    <main id="chat-log" class="chat-log">
+    <main id="chat-log" class="chat-log" aria-live="polite" aria-label="Percakapan">
+      <section class="welcome" id="welcome">
+        <div class="welcome-icon" aria-hidden="true">  <svg viewBox="0 0 64 64" class="mr-logo">
+  <!-- Huruf M -->
+  <path
+    d="M8 48 V16 L24 32 L32 24 V48"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="5"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
 
-      <div class="welcome">
-        <div class="welcome-icon">✦</div>
-        <h2>Halo, bre!</h2>
-        <p>Ada yang ingin lu ceritakan hari ini?</p>
-      </div>
-
-      <div class="message bot">
-        Halo! Ada yang bisa saya bantu?
-      </div>
-
+  <!-- Huruf R -->
+  <path
+    d="M32 16 H43
+       C56 16 56 32 43 32
+       H32 L54 48"
+    fill="none"
+    stroke="#9875FF"
+    stroke-width="5"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+</svg> </div>
+        <h2>selamat datang</h2>
+        <p>Ada yang bisa mira bantu?</p>
+      </section>
     </main>
 
     <footer class="input-area">
       <form id="chat-form" class="chat-form">
-
         <input
           type="text"
           id="user-input"
           placeholder="Ketik pesan..."
           autocomplete="off"
+          aria-label="Pesan"
           required
         >
-
-        <button type="submit" id="send-button">
-          ↑
-        </button>
-
+        <button type="submit" id="send-button" aria-label="Kirim pesan" title="Kirim">↑</button>
       </form>
-
-      <p class="input-caption">
-        Mira AI dapat membuat kesalahan. Periksa informasi penting.
-      </p>
+      <p class="input-caption">Mira AI dapat membuat kesalahan. Periksa informasi penting.</p>
     </footer>
-
   </div>
-
   <script src="script.js"></script>
-
 </body>
 </html>
